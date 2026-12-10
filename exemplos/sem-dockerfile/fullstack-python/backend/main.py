@@ -8,7 +8,8 @@ from pydantic import BaseModel
 from sqlalchemy import create_engine, Column, Integer, String, Boolean, Text, DateTime, ForeignKey
 from sqlalchemy.orm import sessionmaker, declarative_base, relationship, Session
 import bcrypt
-from jose import jwt, JWTError
+import jwt
+from jwt import InvalidTokenError as JWTError
 
 # --- Configuracao ---
 # Banco: no cluster (database: true no deploy.yml) as variáveis DB_* já vêm prontas,
